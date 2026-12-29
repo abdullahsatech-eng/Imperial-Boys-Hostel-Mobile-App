@@ -1,14 +1,14 @@
-# Imperial Boys Hostel — Warden Mobile App Prototype
+# Imperial Boys Hostel � Warden Mobile App
 
-## Run
-1. Extract this ZIP and open the folder in VS Code.
-2. Install Node.js and Expo Go on an Android phone.
-3. Run `npm install`, then `npx expo start`.
-4. Scan the QR code with Expo Go.
+A mobile application designed to help hostel wardens manage daily hostel operations through a centralized dashboard.
 
-## Included
-Dashboard, 28 rooms across four floors, sample student records, warden-created reservations, planned departures, fee structure, facilities and reports.
+## App Features
 
-Room allocation: each floor has rooms 01–04 two-seater, 05–06 three-seater, 07 one-seater. Ground floor has no rooms.
-
-This is a demonstration prototype. Sample data is held in memory and resets after reload. It does not yet have production login, database, cloud sync or real hostel records. No student login and no complaints module.
+- Dashboard: Overview of hostel information and activities.
+- Room Management: Manage 28 rooms across four floors.
+- Student Management: View and manage student records.
+- Reservations: Create and manage room reservations.
+- Planned Departures: Track scheduled student departures.
+- Fee Structure: View hostel fee information.
+- Facilities: Display available hostel facilities.
+- Reports: Access hostel management reports.
